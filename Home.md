@@ -23,3 +23,5 @@ Key changes include:
 2. Select _Storage accounts_ under _Data + Storage_.
 3. Under _Storage accounts_ select the _updateadminaccount_.
 4. Under _Services_ select _Blobs_.
+5. Under _Blob service_, click _+ Container_.
+6. Under _New container_, give the update package a _Name_, for example _1708_.  For _Access type_ select _Blob_ then click _Create_.
