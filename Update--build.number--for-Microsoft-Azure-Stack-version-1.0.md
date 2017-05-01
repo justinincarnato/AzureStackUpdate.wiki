@@ -1,5 +1,3 @@
-# Update -build.number- for Microsoft Azure Stack version 1.0
-
 ## Improvements and fixes
 This update includes quality improvements.  No new features are being introduced in this update.
 
