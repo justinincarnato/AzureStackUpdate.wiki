@@ -1,3 +1,2 @@
-# Using the Updates Tile in Microsoft Azure Stack Technical Preview 2
+# Update -build.number- for Microsoft Azure Stack 1.0
 
-COMING SOON :)
