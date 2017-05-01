@@ -10,13 +10,9 @@ Key changes include:
 
 ## Known issues in this update
 * Microsoft is not currently aware of any issues with this update.
-* B
-* C
 
 ## How to get this update
 * This update can be downloaded from -public.endpoint-.
-* B
-* C
 
 ## How to apply this update
 1. Logon to the Azure Stack Administration portal.
