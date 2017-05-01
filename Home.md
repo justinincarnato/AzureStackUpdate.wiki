@@ -19,6 +19,7 @@ Key changes include:
 * C
 
 ## How to apply this update
-* A
-* B
-* C
+1. Logon to the Azure Stack Administration portal.
+2. Select _Storage accounts_ under _Data + Storage_.
+3. Under _Storage accounts_ select the _updateadminaccount_.
+4. Under _Services_ select _Blobs_.
