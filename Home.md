@@ -9,12 +9,12 @@ Key changes include:
 * C
 
 ## Known issues in this update
-* A
+* Microsoft is not currently aware of any issues with this update.
 * B
 * C
 
 ## How to get this update
-* A
+* This update can be downloaded from -public.endpoint-.
 * B
 * C
 
