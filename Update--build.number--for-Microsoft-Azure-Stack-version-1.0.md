@@ -1,3 +1,6 @@
+## Getting started
+As part of our ongoing commitment to performance, reliability and security, we sometimes need to perform maintenance operations on the Microsoft Azure Stack management infrastructure.  These maintenance operations may impact tenant workloads.  Microsoft recommends notifying users of the maintenance operation and recommend you schedule them during non-business hours as much as possible.  Depending on workloads present on the system, we expect the update to take N hours.
+
 ## Improvements and fixes
 This update includes quality improvements.  No new features are being introduced in this update.
 
