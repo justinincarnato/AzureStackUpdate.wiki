@@ -16,10 +16,10 @@ Key changes include:
 * This update can be downloaded from -public.endpoint-.
 
 ## How to apply this update
-1. Logon to the Azure Stack Administration portal.
-2. Select _Storage accounts_ under _Data + Storage_.
-3. Under _Storage accounts_ select the _updateadminaccount_.
-4. Under _Services_ select _Blobs_.
+1. Logon to the Azure Stack Administration portal and navigate to _More services >_.
+2. Under _Data + Storage_ select _Storage accounts_.
+3. Under _Storage accounts_ select the _updateadminaccount_ under the _Name_ list.
+4. Select _Overview_ then select _Blobs_ under _Services_.
 5. Under _Blob service_, click _+ Container_.
 6. Under _New container_, give the update package a _Name_, for example "Update 1708".  For _Access type_ select _Blob_ then click _OK_.
 7. Select the newly created container and click _Upload_.
