@@ -23,4 +23,4 @@ Key changes include:
 5. Under _Blob service_, click _+ Container_.
 6. Under _New container_, give the update package a _Name_, for example "update-1708".  For _Access type_ select _Container_ then click _OK_.
 7. Select the newly created container and click _Upload_.
-8. Under _Upload blob_, select the _browse_ folder under _Files and browse to the -package.zip- file, select _Open_, then _Upload_, leaving the default properties for both _Blob type_ and _Block size_.
+8. Under _Upload blob_, select the _browse_ folder under _Files_ and browse to the -package.zip- file, select _Open_, then _Upload_, leaving the default properties for both _Blob type_ and _Block size_.
