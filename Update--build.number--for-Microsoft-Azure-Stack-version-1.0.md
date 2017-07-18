@@ -34,7 +34,7 @@ This is a known issue with this build that is caused by a race condition between
 Rerun the update.
 
 ## How to get this update
-* This update can be downloaded from -public.endpoint-.
+* This update can be downloaded from -public endpoint- at GA.
 
 ## How to apply this update
-1. Use the instructions provided in the email sent.
+Use the instructions provided in the email provided until Updates can be managed from the administrator portal.
