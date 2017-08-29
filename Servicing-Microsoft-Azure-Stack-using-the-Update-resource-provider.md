@@ -1,4 +1,4 @@
-Update Microsoft Azure Stack using the Update resource provider #AzureStackUpdate
+Update Microsoft Azure Stack using the Update resource provider #AzureStackUpdate [1.0.170828.1]
 
 **Goal: ** 
 Azure Stack operators are faced with the enormous challenge of keeping their solution both secure and functional. They must ensure the solution is not vulnerable to threats, external or internal—while maintaining negotiated service level agreements.
