@@ -31,8 +31,11 @@ The following procedure shows how to import and install updates as an Azure Stac
 1.	Download the update package from Microsoft and review the contents. An update pacakge will typically consist of a single self-extracting executable (.exe), corresponding bin files (.bin) and a single metadata (.xml) file.  
  
 •	The package.exe file contains the payload for the update, for example the latest cumulative update for Windows Server.  
+
 •	The corresponding package.bin file(s) provide compression for the payload as associated with the executable.
+
 •	The metadata.xml file contains essential information about the update, for example the publisher, name, prerequisite, size and support path URL. 
+
 
 2.	To import the update package to Azure Stack, in the administrator portal, under Data + Storage, click Storage Accounts.
  
