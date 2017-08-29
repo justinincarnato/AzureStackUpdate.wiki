@@ -10,8 +10,11 @@ Solution:
 Microsoft has built the Update resource provider, native to a multi-node Azure Stack deployment.  Managing updates from the administrator portal is a simple process. Operators navigate to the Updates tile to:
 
 •	view important information such as the current stamp version.
+
 •	install updates.
+
 •	review update history for previously installed updates. 
+
 
 As updates are installed, an operator can easily view high-level status as the update process iterates through various subsystems in Azure Stack. Example subsystems include physical hosts, service fabric, infrastructure virtual machines, and services that provide both the administrator and user portals.
 
