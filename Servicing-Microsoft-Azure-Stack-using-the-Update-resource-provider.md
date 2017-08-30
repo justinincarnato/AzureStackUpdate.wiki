@@ -66,4 +66,4 @@ You can drill into the Update tile to view information about updates that may ha
 After an update package is uploaded to Azure Stack, the top-level Update tile will indicate that an update is available, and show the current version of the stamp.
 
 KNOWN ISSUES:  
-1.  After the update has completed successfully, the UI may not reflect the updated version and will express an update is available.  We will address this issue in future builds [13330284].  Use the "Installed updates" filter to review information about previous runs.
+1.  After the update has completed successfully (23 steps), the UI may not reflect the updated version and will express an update is available.  We will address this issue in future builds [13330284].  Use the "Installed updates" filter to review information about previous runs.
