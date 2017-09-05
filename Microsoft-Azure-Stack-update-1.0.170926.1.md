@@ -1,5 +1,5 @@
 ## Getting started
-As part of our ongoing commitment to performance, reliability and security, we sometimes need to perform maintenance operations on the Microsoft Azure Stack management infrastructure.  It is important to note that maintenance operations may impact tenant workloads.  Microsoft strongly recommends notifying users of the maintenance operation and recommend you schedule normal maintenance windows during non-business hours as much as possible.  Depending on workloads present on the system, we expect the update to take approximately (n) hours per physical host (TBD).
+As part of our ongoing commitment to performance, reliability and security, we sometimes need to perform maintenance operations on the Microsoft Azure Stack management infrastructure.  It is important to note that maintenance operations may impact both tenant workloads and portal operations.  Microsoft strongly recommends notifying users of the maintenance operation and recommend you schedule normal maintenance windows during non-business hours as much as possible.  Depending on workloads present on the system, we expect the update to take approximately two hours per physical host.
 
 ## Improvements and fixes
 This is a test update to validate the Update resource provider.  Actual improvements and fixes will be provided in post-GA releases.
